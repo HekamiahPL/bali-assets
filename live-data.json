@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:13:12.640460+00:00",
+  "generatedAt": "2026-12-04T06:05:15.129264+00:00",
   "weather": {
     "location": "Bali · Denpasar",
     "updatedAt": "2026-12-03T13:00",
@@ -22,7 +22,7 @@
     "source": "Open-Meteo"
   },
   "currencyRates": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "nextUpdate": "",
     "source": "Frankfurter / ECB",
     "base": "PLN",
@@ -32,31 +32,31 @@
         "unit": 1
       },
       "IDR": {
-        "rate": 4519.31,
+        "rate": 4495.66,
         "unit": 1
       },
       "EUR": {
-        "rate": 0.2261,
+        "rate": 0.22561,
         "unit": 1
       },
       "USD": {
-        "rate": 0.24546,
+        "rate": 0.24426,
         "unit": 1
       },
       "GBP": {
-        "rate": 0.18853,
+        "rate": 0.18816,
         "unit": 1
       },
       "TRY": {
-        "rate": 12.4844,
+        "rate": 12.4289,
         "unit": 1
       },
       "SGD": {
-        "rate": 0.31779,
+        "rate": 0.31601,
         "unit": 1
       },
       "AUD": {
-        "rate": 0.37049,
+        "rate": 0.36916,
         "unit": 1
       }
     }
