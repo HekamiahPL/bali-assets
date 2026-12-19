@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-19T13:22:23.088165+00:00",
+  "generatedAt": "2026-12-19T18:33:29.709391+00:00",
   "weather": {
     "location": "Bali · Denpasar",
-    "updatedAt": "2026-12-19T21:15",
+    "updatedAt": "2026-12-20T02:30",
     "current": {
-      "temperature": 24.4,
-      "feelsLike": 29.6,
-      "humidity": 98.0,
-      "wind": 5.7,
+      "temperature": 25.2,
+      "feelsLike": 31.2,
+      "humidity": 99.0,
+      "wind": 4.5,
       "label": "Mżawka",
       "icon": "🌦️"
     },
     "tomorrow": {
-      "date": "2026-12-20",
-      "min": 24.7,
-      "max": 29.9,
-      "rainProbability": 100.0,
+      "date": "2026-12-21",
+      "min": 24.8,
+      "max": 28.9,
+      "rainProbability": 97.0,
       "label": "Deszcz",
       "icon": "🌧️"
     },
