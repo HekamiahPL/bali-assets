@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-30T09:30:49.115750+00:00",
+  "generatedAt": "2026-12-30T17:45:47.786114+00:00",
   "weather": {
     "location": "Bali · Denpasar",
-    "updatedAt": "2026-12-30T17:30",
+    "updatedAt": "2026-12-31T01:45",
     "current": {
-      "temperature": 28.3,
-      "feelsLike": 33.9,
-      "humidity": 81.0,
-      "wind": 6.7,
+      "temperature": 25.7,
+      "feelsLike": 31.9,
+      "humidity": 98.0,
+      "wind": 5.0,
       "label": "Mżawka",
       "icon": "🌦️"
     },
     "tomorrow": {
-      "date": "2026-12-31",
-      "min": 25.2,
-      "max": 29.6,
+      "date": "2027-01-01",
+      "min": 24.4,
+      "max": 29.2,
       "rainProbability": 100.0,
-      "label": "Mżawka",
-      "icon": "🌦️"
+      "label": "Deszcz",
+      "icon": "🌧️"
     },
     "source": "Open-Meteo"
   },
   "currencyRates": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "nextUpdate": "",
     "source": "Frankfurter / ECB",
     "base": "PLN",
@@ -32,31 +32,31 @@
         "unit": 1
       },
       "IDR": {
-        "rate": 4440.59,
+        "rate": 4416.04,
         "unit": 1
       },
       "EUR": {
-        "rate": 0.22548,
+        "rate": 0.22525,
         "unit": 1
       },
       "USD": {
-        "rate": 0.24041,
+        "rate": 0.2387,
         "unit": 1
       },
       "GBP": {
-        "rate": 0.18808,
+        "rate": 0.18797,
         "unit": 1
       },
       "TRY": {
-        "rate": 12.4234,
+        "rate": 12.3413,
         "unit": 1
       },
       "SGD": {
-        "rate": 0.3126,
+        "rate": 0.31085,
         "unit": 1
       },
       "AUD": {
-        "rate": 0.36945,
+        "rate": 0.36874,
         "unit": 1
       }
     }
